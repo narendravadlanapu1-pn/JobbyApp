@@ -1,0 +1,118 @@
+/* ===== Header Navbar Styling ===== */
+.nav-header {
+  background-color: #272727;
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 70px;
+  width: 100%;
+  position: fixed;
+  top: 0;
+  z-index: 100;
+}
+
+.nav-content {
+  width: 90%;
+  max-width: 1200px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* ===== Logo ===== */
+.website-logo {
+  width: 130px;
+}
+
+.nav-logo-link {
+  text-decoration: none;
+}
+
+/* ===== Desktop Menu ===== */
+.nav-menu-desktop {
+  list-style-type: none;
+  display: flex;
+  gap: 30px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-link {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: 500;
+  transition: color 0.2s ease-in-out;
+}
+
+.nav-link:hover {
+  color: #4f46e5; /* Indigo accent */
+}
+
+/* ===== Logout Button ===== */
+.logout-btn {
+  background-color: #6366f1;
+  color: #ffffff;
+  border: none;
+  border-radius: 5px;
+  padding: 8px 15px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.logout-btn:hover {
+  background-color: #4f46e5;
+}
+
+/* ===== Mobile Menu ===== */
+.nav-menu-mobile {
+  display: none;
+  list-style-type: none;
+  align-items: center;
+  justify-content: space-around;
+  gap: 20px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-icon-link,
+.nav-icon-btn {
+  background: none;
+  border: none;
+  color: #ffffff;
+  cursor: pointer;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+}
+
+.nav-icon {
+  font-size: 22px;
+  color: #ffffff;
+  transition: color 0.2s;
+}
+
+.nav-icon:hover {
+  color: #4f46e5;
+}
+
+/* ===== Responsive Design ===== */
+@media screen and (max-width: 768px) {
+  .nav-menu-desktop {
+    display: none;
+  }
+
+  .logout-btn {
+    display: none;
+  }
+
+  .nav-menu-mobile {
+    display: flex;
+  }
+
+  .website-logo {
+    width: 110px;
+  }
+}
